@@ -1,6 +1,6 @@
 # TapShot for Mac
 
-[**Download TapShot 1.1.0 for macOS**](https://github.com/haroonsulahri/TapShot-Downloads/releases/download/v1.1.0/TapShot-1.1.0.zip)
+[**Download TapShot 1.1.1 for macOS**](https://github.com/haroonsulahri/TapShot-Downloads/releases/download/v1.1.1/TapShot-1.1.1.zip)
 
 Capture a screenshot with a trackpad tap. Draw, highlight, crop or add text, then switch apps and paste. TapShot copies each finished edit and keeps the editor open.
 
@@ -10,10 +10,10 @@ Requires macOS 13 or later and a supported trackpad. The ZIP includes a universa
 
 | Tap | Action |
 |---|---|
-| **3 fingers at the bottom edge** | Drag over the area to copy it and open the editor |
+| **3 fingers at the bottom edge** | Drag over the area to copy it and show a small preview |
 | **⇧ Shift + 3 fingers at the bottom edge** | Copy and open the editor immediately |
 | **⌥ Option + 3 fingers at the bottom edge** | Screenshot → clipboard **and** saved to Downloads |
-| **3 fingers near the top edge** | Paste (⌘V): text, images, files |
+| **3 fingers near the top edge** | Paste with ⌘V. Select text first to replace it in an editable field. |
 | **4 fingers**, tap or slide down (towards you) | Copy (⌘C) |
 | **5 fingers** | Copy the text in a screen area you select (OCR) |
 
@@ -44,10 +44,15 @@ If a gesture does nothing, open the TapShot menu: missing permissions show an **
 
 ## Draw on a screenshot
 
-The editor opens automatically after capture. Each completed edit replaces the clipboard
-image. Switch apps and paste with ⌘V at any time. The editor stays open while you work.
-For the six-second corner preview instead, turn off **Edit After Capture** and leave
-**Show Messages** on. Hold Shift during a tap to open the editor directly in either mode.
+TapShot copies the screenshot immediately. Click the small bottom-right preview to edit
+or click × to dismiss it. The preview disappears after six seconds of inactivity.
+Use the arrows to browse recent captures before the preview closes. The latest copy stays
+on the clipboard and any editor you opened stays open.
+
+Hold Shift during the tap to open the editor directly. Turn on **Edit After Capture** for
+this behavior on every shot. With both **Show Messages** and **Edit After Capture** off,
+a normal tap copies without a preview. Each completed edit updates the clipboard.
+Switch apps and paste with ⌘V at any time. The editor stays open while you work.
 
 Choose **Pen**, **Highlighter**, **Arrow**, **Rectangle** or **Circle**, then pick a colour and width.
 Drag an arrow from its tail to the target. Drag between opposite corners for a rectangle or oval.
