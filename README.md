@@ -1,6 +1,6 @@
 # TapShot for Mac
 
-[**Download TapShot 1.2.1 for macOS**](https://github.com/haroonsulahri/TapShot-Downloads/releases/download/v1.2.1/TapShot-1.2.1.zip)
+[**Download TapShot 1.2.2 for macOS**](https://github.com/haroonsulahri/TapShot-Downloads/releases/download/v1.2.2/TapShot-1.2.2.zip)
 
 Capture a screenshot with a trackpad tap. Draw, highlight, crop or add text, then switch apps and paste. TapShot copies each finished edit and keeps the editor open.
 
@@ -37,6 +37,10 @@ release feed daily. Use **Check for Updates…** in the menu bar to check now. S
 open screenshot edits before choosing to install and relaunch. Turn off **Automatically
 Check for Updates** to check only on demand. Update checks contact GitHub and do not
 send screenshots or clipboard contents.
+
+Starting with 1.2.2, scheduled updates show a small banner in the top-right corner even
+when the menu bar icon is hidden. Choose **View Update** to open the installer or
+**Remind in 1 Hour** to snooze the banner. The reminder does not change your icon setting.
 
 ## Permissions
 
