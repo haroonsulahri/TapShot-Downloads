@@ -1,6 +1,6 @@
 # TapShot for Mac
 
-[**Download TapShot 1.2.2 for macOS**](https://github.com/haroonsulahri/TapShot-Downloads/releases/download/v1.2.2/TapShot-1.2.2.zip)
+[**Download TapShot 1.2.3 for macOS**](https://github.com/haroonsulahri/TapShot-Downloads/releases/download/v1.2.3/TapShot-1.2.3.zip)
 
 Capture a screenshot with a trackpad tap. Draw, highlight, crop or add text, then switch apps and paste. TapShot copies each finished edit and keeps the editor open.
 
@@ -88,6 +88,9 @@ capture. Use ⌘S to keep a file with your edits. Close the window with ⌘W whe
 The clipboard holds only the latest copy. Closing the window ends the editing session.
 
 ## Tips
+
+- With **Show Messages** enabled, a copy gesture shows **Copying…** immediately, followed by **Copied** or **Nothing to copy**.
+- If the top-edge paste tap clears a selection, TapShot tries to restore it in the same editable field before sending ⌘V. If the original selection can no longer be confirmed, select the text again and retry. Apps that do not expose a selection through Accessibility use normal ⌘V behavior.
 
 - Choose **Hide Menu Bar Icon…** → **Hide Icon** to keep using gestures with the icon hidden.
   TapShot remembers this choice across launches. To restore the icon, open **TapShot** from
