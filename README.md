@@ -1,6 +1,6 @@
 # TapShot for Mac
 
-[**Download TapShot 1.2.0 for macOS**](https://github.com/haroonsulahri/TapShot-Downloads/releases/download/v1.2.0/TapShot-1.2.0.zip)
+[**Download TapShot 1.2.1 for macOS**](https://github.com/haroonsulahri/TapShot-Downloads/releases/download/v1.2.1/TapShot-1.2.1.zip)
 
 Capture a screenshot with a trackpad tap. Draw, highlight, crop or add text, then switch apps and paste. TapShot copies each finished edit and keeps the editor open.
 
