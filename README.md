@@ -1,6 +1,6 @@
 # TapShot for Mac
 
-[**Download TapShot 1.1.1 for macOS**](https://github.com/haroonsulahri/TapShot-Downloads/releases/download/v1.1.1/TapShot-1.1.1.zip)
+[**Download TapShot 1.2.0 for macOS**](https://github.com/haroonsulahri/TapShot-Downloads/releases/download/v1.2.0/TapShot-1.2.0.zip)
 
 Capture a screenshot with a trackpad tap. Draw, highlight, crop or add text, then switch apps and paste. TapShot copies each finished edit and keeps the editor open.
 
@@ -29,6 +29,14 @@ its own finger count. No BetterTouchTool, no subscription.
 2. Quit any running copy of TapShot. Move **TapShot.app** to **Applications** and open it.
 3. This build is self-signed and has not been notarized by Apple. If macOS blocks it, review
    [Apple’s guidance](https://support.apple.com/en-us/102445) before deciding whether to open it.
+
+### Updates
+
+Install 1.2.0 or newer manually once. After that, TapShot checks the public GitHub
+release feed daily. Use **Check for Updates…** in the menu bar to check now. Save any
+open screenshot edits before choosing to install and relaunch. Turn off **Automatically
+Check for Updates** to check only on demand. Update checks contact GitHub and do not
+send screenshots or clipboard contents.
 
 ## Permissions
 
